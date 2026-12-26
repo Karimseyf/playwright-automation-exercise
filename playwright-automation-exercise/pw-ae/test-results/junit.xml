@@ -1,0 +1,60 @@
+<testsuites id="" name="" tests="11" failures="0" skipped="11" errors="0" time="0.03195600000000002">
+<testsuite name="api/api.spec.ts" timestamp="2026-12-26T10:12:46.802Z" hostname="api" tests="2" failures="0" skipped="2" time="0" errors="0">
+<testcase name="TC-001 products list is returned @smoke" classname="api/api.spec.ts" time="0">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="TC-005 valid credentials are verified @smoke" classname="api/api.spec.ts" time="0">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/auth.spec.ts" timestamp="2026-12-26T10:12:46.802Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="TC-007 valid login @smoke" classname="ui/auth.spec.ts" time="0">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/shop.spec.ts" timestamp="2026-12-26T10:12:46.802Z" hostname="chromium" tests="2" failures="0" skipped="2" time="0" errors="0">
+<testcase name="TC-011 search shows matching products @smoke" classname="ui/shop.spec.ts" time="0">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="TC-014 logged-in user completes an order @smoke" classname="ui/shop.spec.ts" time="0">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/auth.spec.ts" timestamp="2026-12-26T10:12:46.802Z" hostname="firefox" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="TC-007 valid login @smoke" classname="ui/auth.spec.ts" time="0">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/shop.spec.ts" timestamp="2026-12-26T10:12:46.802Z" hostname="firefox" tests="2" failures="0" skipped="2" time="0" errors="0">
+<testcase name="TC-011 search shows matching products @smoke" classname="ui/shop.spec.ts" time="0">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="TC-014 logged-in user completes an order @smoke" classname="ui/shop.spec.ts" time="0">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/auth.spec.ts" timestamp="2026-12-26T10:12:46.802Z" hostname="webkit" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="TC-007 valid login @smoke" classname="ui/auth.spec.ts" time="0">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/shop.spec.ts" timestamp="2026-12-26T10:12:46.802Z" hostname="webkit" tests="2" failures="0" skipped="2" time="0" errors="0">
+<testcase name="TC-011 search shows matching products @smoke" classname="ui/shop.spec.ts" time="0">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="TC-014 logged-in user completes an order @smoke" classname="ui/shop.spec.ts" time="0">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+</testsuites>
